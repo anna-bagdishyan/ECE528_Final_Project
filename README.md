@@ -35,7 +35,6 @@ The ESP32 handles Bluetooth communication with the PS4 controller using the Blue
 To verify the design, each behavior was tested individually. Communication between the PS4 controller, ESP32, and MSP432 was first verified using the serial terminal to ensure that the correct commands were being sent and received. For hunger and happiness, the values were monitored through the serial terminal to check that the LEDs changed accordingly. For dancing and walking, the motor speeds and movements were adjusted until the desired movements were observed. 
 
 ## Video Demonstration
-buddy u have the video in ur google drive
-[Demonstration Video Result](copypastelinkhere)
+[Demonstration Video Result](https://drive.google.com/file/d/17Dupo6ys-Wrxz99HXrk58GibRlGzcEnR/view?usp=sharing)
 
 
