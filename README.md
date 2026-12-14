@@ -15,6 +15,7 @@ An ESP32 microcontroller will be used to establish Bluetooth communication betwe
 A finite state machine (FSM) is used to keep track of the pet's current activity and determine which functions control the motors. This lets certain behaviors to take priority over others and prevents conflict between behaviors. 
 
 ## System Architecture
+<img width="541" height="541" alt="blockdiagram3" src="https://github.com/anna-bagdishyan/ECE528_Final_Project/blob/main/Screenshots/block_diagram.png" />
 
 ## Interfaces and Peripherals
 | Function | Pin | Description |
@@ -33,8 +34,8 @@ The ESP32 handles Bluetooth communication with the PS4 controller using the Blue
 ## Verification and Testing
 To verify the design, each behavior was tested individually. Communication between the PS4 controller, ESP32, and MSP432 was first verified using the serial terminal to ensure that the correct commands were being sent and received. For hunger and happiness, the values were monitored through the serial terminal to check that the LEDs changed accordingly. For dancing and walking, the motor speeds and movements were adjusted until the desired movements were observed. 
 
-
-
 ## Video Demonstration
 buddy u have the video in ur google drive
+[Demonstration Video Result](copypastelinkhere)
+
 
