@@ -4,15 +4,15 @@
 The objective of this project was to make a robotic pet with happiness and hunger levels that require care and interaction, and allows the user to control and interact with the pet using a PS4 controller.
 
 ## Background and Methodology
-The robotic pet’s food level will be represented by the brightness of the red LED on the MSP432 Launchpad board, while the RGB LED will represent its happiness level by displaying different colors. As the pet’s hunger decreases, the red LED will become dimmer. The RGB LED changes from green to yellow, blue, and red as the pet's happiness level decreases. 
+The robotic pet’s food level will be represented by the brightness of the red LED on the MSP432 LaunchPad board, while the RGB LED will represent its happiness level by displaying different colors. As the pet’s food level decreases, the red LED will become dimmer. The RGB LED will change from green to yellow, then blue, and finally red as the pet’s happiness level decreases.
 
-A PS4 controller is used to interact with the robotic pet. When the X button is pressed, the pet will dance, which increases its happiness level. When the triangle button is pressed and held, the user will be able to manually control the pet’s movement using the controller’s joystick.
+A PS4 controller will be used to interact with the robotic pet. When the X button is pressed, the pet will dance, increasing its happiness level. While the triangle button is held down, the user will be able to manually control the pet’s movement using the controller’s joystick.
 
-Pressing the square button will feed the pet. When the circle button is pressed, the pet will go on an autonomous walk using a random number generator to determine its movements. Bumper switches are used to detect obstacles, which allows the pet to back up and turn away and continue walking. Completing a walk increases the pet's hunger level. If either the food or happiness level reaches zero, the pet throws a tantrum by alternating between spinning left and right until its needs are addressed. During this state, the pet cannot be manually controlled. 
+Pressing the square button will feed the pet. When the circle button is pressed, the pet will go on an autonomous walk, using a random number generator to determine its movements. Bumper switches will detect obstacles, allowing the pet to back up, turn away, and continue walking. Completing a walk will decrease the pet’s food level. If either the food or happiness level reaches zero, the pet will throw a tantrum by alternating between spinning left and right until its needs are addressed. During this state, the pet cannot be manually controlled.
 
-An ESP32 microcontroller will be used to establish Bluetooth communication between the controller and the pet. The ESP32 will use the Bluepad32 library to receive inputs from the PS4 controller and give the corresponding commands to the MSP432 microcontroller through UART. 
+An ESP32 microcontroller will establish Bluetooth communication between the controller and the pet. The ESP32 will use the Bluepad32 library to receive inputs from the PS4 controller and send the corresponding commands to the MSP432 microcontroller through UART.
 
-A finite state machine (FSM) is used to keep track of the pet's current activity and determine which functions control the motors. This lets certain behaviors to take priority over others and prevents conflict between behaviors. 
+A finite state machine (FSM) will keep track of the pet’s current activity and determine which functions control the motors. This will allow certain behaviors to take priority over others and prevent conflicts between behaviors.
 
 ## System Architecture
 <img width="541" height="541" alt="blockdiagram3" src="https://github.com/anna-bagdishyan/ECE528_Final_Project/blob/main/Screenshots/block_diagram.png" />
